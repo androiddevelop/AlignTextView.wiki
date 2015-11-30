@@ -10,14 +10,14 @@ CBAlignTextView则从另一角度进行操作，保留着原生TextView应有的
 ####使用
 **直接引用即可**
 
-    <me.codeboy.android.lib.CBAlignTextView
+    <me.codeboy.android.aligntextview.CBAlignTextView
             android:id="@+id/cbAlignTv"
             android:textIsSelectable="true"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"/>
 
 
-    <me.codeboy.android.lib.AlignTextView
+    <me.codeboy.android.aligntextview.AlignTextView
             android:id="@+id/alignTv"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"/>
