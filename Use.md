@@ -1,7 +1,7 @@
 ####简单说明
 **AlignTextView**
 
-AlignTextView是比较早的版本，完全重写TextView的onDraw方法，计算每行应该显示多少字符，进而进行绘制，所以很多原生的功能没有或者失效，例如选择复制(选择时错位)。
+AlignTextView完全重写TextView的onDraw方法，计算每行应该显示多少字符，进而进行绘制，所以很多原生的功能没有或者失效，例如选择复制(选择时错位)。
 
 **CBAlignTextView**
 
