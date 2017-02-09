@@ -5,7 +5,7 @@ AlignTextView完全重写TextView的onDraw方法，计算每行应该显示多�
 
 **CBAlignTextView**
 
-CBAlignTextView则从另一角度进行操作，保留着原生TextView应有的功能.原生的TextView是以word进行分行的，为了能够依旧按照此规则进行，CBTextView则对TextView的内容进行了小幅度修改，增加了空格来使TextView看着像按照字符进行分行一样。在要换行的地方进行添加空格处理，这样就可以在合适的位置换行，同时也不会打乱原生的TextView的排版换行选择复制等问题，同时为了能够弥补右侧添加空格所占的空间，CBTextView自动给paddingLedt添加了空格所占的宽度。为了能够使右端尽可能的对齐，将右侧多出的空隙尽可能的分配到该行的标点(可以自定义)后面，达到两段对齐的效果。
+CBAlignTextView则从另一角度进行操作，保留着原生TextView应有的功能.原生的TextView是以word进行分行的，为了能够依旧按照此规则进行，CBTextView则对TextView的内容进行了小幅度修改，增加了空格来使TextView看着像按照字符进行分行一样。在要换行的地方进行添加空格处理，这样就可以在合适的位置换行，同时也不会打乱原生的TextView的排版换行选择复制等问题，同时为了能够弥补右侧添加空格所占的空间，CBTextView自动给paddingLeft添加了空格所占的宽度。为了能够使右端尽可能的对齐，将右侧多出的空隙尽可能的分配到该行的标点(可以自定义)后面，达到两段对齐的效果。
 
 ####使用
 **直接引用即可**
